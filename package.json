@@ -1,19 +1,16 @@
 {
-    "name": "cryptonight-hashing",
-    "version": "9.0.2",
-    "main": "cryptonight-hashing",
-    "author": {
-        "name": "Multiple",
-        "email": "Check The Git Repo"
-    },
+    "name": "@leocuvee/cryptonight-hashing",
+    "version": "9.0.3",
+    "main": "index.js",
+    "author": "Multiple <Check The Git Repo>",
     "license": "GPL-3.0-or-later",
     "repository": {
         "type": "git",
-        "url": "https://github.com/MoneroOcean/node-cryptonight-hashing.git"
+        "url": "git+https://github.com/MoneroOcean/node-cryptonight-hashing.git"
     },
     "dependencies": {
         "bindings": "*",
-        "nan":      "^2.8.0"
+        "nan": "^2.8.0"
     },
     "keywords": [
         "cryptonight",
@@ -21,5 +18,18 @@
         "forknote",
         "bytecoin",
         "monero"
-    ]
+    ],
+    "description": "Cryptonight hashing functions for node.js.",
+    "directories": {
+        "test": "tests"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "install": "node-gyp rebuild"
+    },
+    "gypfile": true,
+    "bugs": {
+        "url": "https://github.com/MoneroOcean/node-cryptonight-hashing/issues"
+    },
+    "homepage": "https://github.com/MoneroOcean/node-cryptonight-hashing#readme"
 }
