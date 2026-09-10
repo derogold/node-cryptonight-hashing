@@ -1,12 +1,12 @@
 {
     "name": "@leocuvee/cryptonight-hashing",
-    "version": "9.0.3",
+    "version": "9.0.4",
     "main": "index.js",
     "author": "Multiple <Check The Git Repo>",
     "license": "GPL-3.0-or-later",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/MoneroOcean/node-cryptonight-hashing.git"
+        "url": "git+https://github.com/derogold/node-cryptonight-hashing.git"
     },
     "dependencies": {
         "bindings": "*",
@@ -20,16 +20,25 @@
         "monero"
     ],
     "description": "Cryptonight hashing functions for node.js.",
+    "files": [
+        "index.js",
+        "binding.gyp",
+        "README.md",
+        "multihashing.cc",
+        "xmrig/**",
+        "tests/**"
+    ],
     "directories": {
         "test": "tests"
     },
     "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1",
+        "test": "node tests/derogold-upx2.js",
+        "test:legacy": "cd tests && bash run.sh",
         "install": "node-gyp rebuild"
     },
     "gypfile": true,
     "bugs": {
-        "url": "https://github.com/MoneroOcean/node-cryptonight-hashing/issues"
+        "url": "https://github.com/derogold/node-cryptonight-hashing/issues"
     },
-    "homepage": "https://github.com/MoneroOcean/node-cryptonight-hashing#readme"
+    "homepage": "https://github.com/derogold/node-cryptonight-hashing#readme"
 }
